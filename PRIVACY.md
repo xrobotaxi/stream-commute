@@ -2,7 +2,7 @@
 
 ## The short version
 
-Stream has no server of its own. The person who made it cannot see your trips or your location. There are no ads and no tracking.
+The person who made Stream cannot see your trips or your location. There are no ads and no tracking.
 
 ## What stays on your iPhone
 
@@ -19,7 +19,7 @@ To show you things, Stream asks these services directly from your iPhone. Like a
 - Apple: addresses you look up, your location, and the map area
 - Open-Meteo: a location, for the weather. Open-Meteo says it deletes its logs after 90 days
 - TransSee: the bus route and stop you picked
-- MTA: a request for subway times. It does not include your location
+- Stream’s own small server, for subway times: which group of train lines you need, such as N Q R W. It is not sent your trip, station, address or location. Expo runs the server and keeps a log of requests. The person who made Stream can see each request’s time, type of phone or browser, and region in it
 - New York State open data: station names you search for
 
 ## Only if you set them up
